@@ -1,0 +1,442 @@
+{:lang :mg,
+ :book :hebrews,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "cc403ec0e48806f2a1badcd65a31e3b88c4a41bb63869ccbcd842aebecac3609"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z",
+  25 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἡ" "ny"]
+   ["φιλαδελφία" "fitiavana anaty"]
+   ["μενέτω." "aoka hizetra"]],
+  2
+  [["τῆς" "ny"]
+   ["φιλοξενίας" "fandraisam-bahiny"]
+   ["μὴ" "aza"]
+   ["ἐπιλανθάνεσθε·" "manadino"]
+   ["διὰ" "amin'ny"]
+   ["ταύτης" "izao"]
+   ["γὰρ" "fa"]
+   ["ἔλαθόν" "tsy nahalala"]
+   ["τινες" "olona sasany"]
+   ["ξενίσαντες" "nandray vahiny"]
+   ["ἀγγέλους." "anjely"]],
+  3
+  [["μιμνῄσκεσθε" "mahatsiarovy"]
+   ["τῶν" "ny"]
+   ["δεσμίων" "gadratra"]
+   ["ὡς" "toa"]
+   ["συνδεδεμένοι," "miara-migadratra"]
+   ["τῶν" "amin'ny"]
+   ["κακουχουμένων" "ampijaliana"]
+   ["ὡς" "toa"]
+   ["καὶ" "sy"]
+   ["αὐτοὶ" "ianareo mihitsy"]
+   ["ὄντες" "sady"]
+   ["ἐν" "ao"]
+   ["σώματι." "vatana"]],
+  4
+  [["τίμιος" "mento"]
+   ["ὁ" "ny"]
+   ["γάμος" "fanambadiana"]
+   ["ἐν" "amin'ny"]
+   ["πᾶσιν" "ny rehetra"]
+   ["καὶ" "ary"]
+   ["ἡ" "ny"]
+   ["κοίτη" "fandriana"]
+   ["ἀμίαντος," "tsy voaloto"]
+   ["πόρνους" "fijangajangana"]
+   ["γὰρ" "fa"]
+   ["καὶ" "sy"]
+   ["μοιχοὺς" "fijangajangana vady"]
+   ["κρινεῖ" "hitsara"]
+   ["ὁ" "ny"]
+   ["θεός." "Andriamanitra"]],
+  5
+  [["ἀφιλάργυρος" "tsy tia vola"]
+   ["ὁ" "ny"]
+   ["τρόπος," "fihetsika"]
+   ["ἀρκούμενοι" "faly amin'ny"]
+   ["τοῖς" "izay"]
+   ["παροῦσιν·" "manan-droa"]
+   ["αὐτὸς" "Izy mihitsy"]
+   ["γὰρ" "fa"]
+   ["εἴρηκεν," "nolazainy"]
+   ["οὐ" "tsy"]
+   ["μή" "hahafoy"]
+   ["σε" "anao"]
+   ["ἀνῶ" "ary tsy"]
+   ["οὐδ'" "hitely"]
+   ["οὐ" "tsy"]
+   ["μή" "hahafoy"]
+   ["σε" "anao"]
+   ["ἐγκαταλείπω," "hanjavoko"]],
+  6
+  [["ὥστε" "ka"]
+   ["θαρροῦντας" "matoky"]
+   ["ἡμᾶς" "isika"]
+   ["λέγειν," "hilaza"]
+   ["κύριος" "Tompo"]
+   ["ἐμοὶ" "ahy"]
+   ["βοηθός," "mpamonjy"]
+   ["οὐ" "tsy"]
+   ["φοβηθήσομαι·" "hatahotako"]
+   ["τί" "inona"]
+   ["ποιήσει" "hataon'ny"]
+   ["μοι" "amiko"]
+   ["ἄνθρωπος;" "olona"]],
+  7
+  [["Μνημονεύετε" "Tsarovy"]
+   ["τῶν" "ny"]
+   ["ἡγουμένων" "mpanoro-dalana"]
+   ["ὑμῶν," "anareo"]
+   ["οἵτινες" "izay"]
+   ["ἐλάλησαν" "niteny"]
+   ["ὑμῖν" "taminao"]
+   ["τὸν" "ny"]
+   ["λόγον" "teny"]
+   ["τοῦ" "ny"]
+   ["θεοῦ," "Andriamanitra"]
+   ["ὧν" "izay"]
+   ["ἀναθεωροῦντες" "jianao mafy"]
+   ["τὴν" "ny"]
+   ["ἔκβασιν" "faran'ny fiainana"]
+   ["τῆς" "ny"]
+   ["ἀναστροφῆς" "fihetsika"]
+   ["μιμεῖσθε" "manahaka"]
+   ["τὴν" "ny"]
+   ["πίστιν." "finoana"]],
+  8
+  [["Ἰησοῦς" "Jesosy"]
+   ["Χριστὸς" "Kristy"]
+   ["ἐχθὲς" "omaly"]
+   ["καὶ" "sy"]
+   ["σήμερον" "androany"]
+   ["ὁ" "Izy"]
+   ["αὐτός," "ihany"]
+   ["καὶ" "ka"]
+   ["εἰς" "hatrany"]
+   ["τοὺς" "amin'ny"]
+   ["αἰῶνας." "taona rehetra"]],
+  9
+  [["διδαχαῖς" "fampianarana"]
+   ["ποικίλαις" "samihafa"]
+   ["καὶ" "sy"]
+   ["ξέναις" "vahiny"]
+   ["μὴ" "aza"]
+   ["παραφέρεσθε·" "entina mivezivezy"]
+   ["καλὸν" "tsara"]
+   ["γὰρ" "fa"]
+   ["χάριτι" "fahasoavana"]
+   ["βεβαιοῦσθαι" "no mampahery"]
+   ["τὴν" "ny"]
+   ["καρδίαν," "fo"]
+   ["οὐ" "tsy"]
+   ["βρώμασιν," "sakafo"]
+   ["ἐν" "amin'izay"]
+   ["οἷς" "izay"]
+   ["οὐκ" "tsy"]
+   ["ὠφελήθησαν" "nahazo soa"]
+   ["οἱ" "ny"]
+   ["περιπατοῦντες." "mandeha"]],
+  10
+  [["Ἔχομεν" "Manana"]
+   ["θυσιαστήριον" "alitara"]
+   ["ἐξ" "avy amin'ny"]
+   ["οὗ" "izay"]
+   ["φαγεῖν" "hohanina"]
+   ["οὐκ" "tsy"]
+   ["ἔχουσιν" "manana"]
+   ["ἐξουσίαν" "zo"]
+   ["οἱ" "ny"]
+   ["τῇ" "ao an-toby"]
+   ["σκηνῇ" "lay"]
+   ["λατρεύοντες." "manompo"]],
+  11
+  [["ὧν" "ireo"]
+   ["γὰρ" "fa"]
+   ["εἰσφέρεται" "dia ampidirina"]
+   ["ζώων" "biby fiaina"]
+   ["τὸ" "ny"]
+   ["αἷμα" "rà"]
+   ["περὶ" "ho an'ny"]
+   ["ἁμαρτίας" "ota"]
+   ["εἰς" "ao anatin'ny"]
+   ["τὰ" "ny"]
+   ["ἅγια" "zava masina"]
+   ["διὰ" "amin'ny"]
+   ["τοῦ" "ny"]
+   ["ἀρχιερέως," "mpisoronabe"]
+   ["τούτων" "ireo"]
+   ["τὰ" "ny"]
+   ["σώματα" "vatana"]
+   ["κατακαίεται" "dia dorana tanteraka"]
+   ["ἔξω" "ivoan'ny"]
+   ["τῆς" "ny"]
+   ["παρεμβολῆς." "toeram-piadiana"]],
+  12
+  [["διὸ" "Noho izany"]
+   ["καὶ" "ko"]
+   ["Ἰησοῦς," "Jesosy"]
+   ["ἵνα" "mba hanehoany"]
+   ["ἁγιάσῃ" "hamasina"]
+   ["διὰ" "amin'ny"]
+   ["τοῦ" "ny"]
+   ["ἰδίου" "tenany"]
+   ["αἵματος" "rà"]
+   ["τὸν" "ny"]
+   ["λαόν," "olona"]
+   ["ἔξω" "ivelan'ny"]
+   ["τῆς" "ny"]
+   ["πύλης" "vavahady"]
+   ["ἔπαθεν." "nijaly"]],
+  13
+  [["τοίνυν" "Koa"]
+   ["ἐξερχώμεθα" "Aoka isika hivoaka"]
+   ["πρὸς" "mankany aminy"]
+   ["αὐτὸν" "izy"]
+   ["ἔξω" "ivelan'ny"]
+   ["τῆς" "ny"]
+   ["παρεμβολῆς," "toeram-piadiana"]
+   ["τὸν" "ny"]
+   ["ὀνειδισμὸν" "fahafaham-baraka"]
+   ["αὐτοῦ" "azy"]
+   ["φέροντες·" "mitondra"]],
+  14
+  [["οὐ" "tsy"]
+   ["γὰρ" "fa"]
+   ["ἔχομεν" "manana"]
+   ["ὧδε" "eto"]
+   ["μένουσαν" "maharitra"]
+   ["πόλιν," "tanàna"]
+   ["ἀλλὰ" "fa"]
+   ["τὴν" "izay"]
+   ["μέλλουσαν" "efa ho avy"]
+   ["ἐπιζητοῦμεν." "no tadiavina"]],
+  15
+  [["Δι'" "Amin'ny"]
+   ["αὐτοῦ" "azy"]
+   ["οὖν" "noho izany"]
+   ["ἀναφέρωμεν" "atolotsika"]
+   ["θυσίαν" "fanatitra"]
+   ["αἰνέσεως" "fankasitrahana"]
+   ["διαπαντὸς" "mandrakariva"]
+   ["τῷ" "amin'ilay"]
+   ["θεῷ," "Andriamanitra"]
+   ["τοῦτ'" "izany"]
+   ["ἔστιν" "dia"]
+   ["καρπὸν" "voa"]
+   ["χειλέων" "molotra"]
+   ["ὁμολογούντων" "milaza"]
+   ["τῷ" "amin'ny"]
+   ["ὀνόματι" "anarana"]
+   ["αὐτοῦ." "azy"]],
+  16
+  [["τῆς" "ny"]
+   ["δὲ" "fa"]
+   ["εὐποιΐας" "fanaovana soa"]
+   ["καὶ" "ary"]
+   ["κοινωνίας" "fizarana"]
+   ["μὴ" "aza"]
+   ["ἐπιλανθάνεσθε," "hadino"]
+   ["τοιαύταις" "samy manana"]
+   ["γὰρ" "fa"]
+   ["θυσίαις" "fanatitra"]
+   ["εὐαρεστεῖται" "dia mahafaly"]
+   ["ὁ" "ny"]
+   ["θεός." "Andriamanitra"]],
+  17
+  [["Πείθεσθε" "Mihainoa"]
+   ["τοῖς" "ny"]
+   ["ἡγουμένοις" "mitondra"]
+   ["ὑμῶν" "anareo"]
+   ["καὶ" "ary"]
+   ["ὑπείκετε," "manoà"]
+   ["αὐτοὶ" "izy"]
+   ["γὰρ" "fa"]
+   ["ἀγρυπνοῦσιν" "mibatrika"]
+   ["ὑπὲρ" "ho an'ny"]
+   ["τῶν" "ny"]
+   ["ψυχῶν" "fanahy"]
+   ["ὑμῶν" "anareo"]
+   ["ὡς" "toy ny"]
+   ["λόγον" "hamaly"]
+   ["ἀποδώσοντες," "hitsara"]
+   ["ἵνα" "mba hanaovany"]
+   ["μετὰ" "amin'ny"]
+   ["χαρᾶς" "fifaliana"]
+   ["τοῦτο" "izany"]
+   ["ποιῶσιν" "ary aza"]
+   ["καὶ" "manao"]
+   ["μὴ" "miaraka amin'ny"]
+   ["στενάζοντες," "mitomany"]
+   ["ἀλυσιτελὲς" "tsy mahasoa"]
+   ["γὰρ" "fa"]
+   ["ὑμῖν" "anareo"]
+   ["τοῦτο." "izany"]],
+  18
+  [["Προσεύχεσθε" "Mivavaha"]
+   ["περὶ" "ho an'i"]
+   ["ἡμῶν," "isika"]
+   ["πειθόμεθα" "mihaino"]
+   ["γὰρ" "fa"]
+   ["ὅτι" "fa"]
+   ["καλὴν" "tsara"]
+   ["συνείδησιν" "feo"]
+   ["ἔχομεν," "manana"]
+   ["ἐν" "amin'ny"]
+   ["πᾶσιν" "zavatra rehetra"]
+   ["καλῶς" "tsara"]
+   ["θέλοντες" "te"]
+   ["ἀναστρέφεσθαι." "hitondra"]],
+  19
+  [["περισσοτέρως" "indrindra"]
+   ["δὲ" "kosa"]
+   ["παρακαλῶ" "mangataka"]
+   ["τοῦτο" "izao"]
+   ["ποιῆσαι" "hanao"]
+   ["ἵνα" "mba hahatongavana"]
+   ["τάχιον" "haingana"]
+   ["ἀποκατασταθῶ" "ampidianana"]
+   ["ὑμῖν." "aminareo"]],
+  20
+  [["Ὁ" "ny"]
+   ["δὲ" "fa"]
+   ["θεὸς" "Andriamanitra"]
+   ["τῆς" "ny"]
+   ["εἰρήνης," "fiadanana"]
+   ["ὁ" "ny"]
+   ["ἀναγαγὼν" "nampakatra"]
+   ["ἐκ" "avy"]
+   ["νεκρῶν" "maty"]
+   ["τὸν" "ny"]
+   ["ποιμένα" "mpiandry"]
+   ["τῶν" "ny"]
+   ["προβάτων" "ondry"]
+   ["τὸν" "ny"]
+   ["μέγαν" "lehibe"]
+   ["ἐν" "amin'ny"]
+   ["αἵματι" "ra"]
+   ["διαθήκης" "fanekena"]
+   ["αἰωνίου," "mandrakizay"]
+   ["τὸν" "ny"]
+   ["κύριον" "Tompo"]
+   ["ἡμῶν" "antsika"]
+   ["Ἰησοῦν," "Jesosy"]],
+  21
+  [["καταρτίσαι" "hahavita"]
+   ["ὑμᾶς" "anareo"]
+   ["ἐν" "amin'ny"]
+   ["παντὶ" "tsara"]
+   ["ἀγαθῷ" "rea rehetra"]
+   ["εἰς" "hanao"]
+   ["τὸ" "ny"]
+   ["ποιῆσαι" "hanao"]
+   ["τὸ" "ny"]
+   ["θέλημα" "sitrapo"]
+   ["αὐτοῦ," "azy"]
+   ["ποιῶν" "manao"]
+   ["ἐν" "ao"]
+   ["ἡμῖν" "antsika"]
+   ["τὸ" "ny"]
+   ["εὐάρεστον" "mahafaly"]
+   ["ἐνώπιον" "eo anatrehan'"]
+   ["αὐτοῦ" "azy"]
+   ["διὰ" "amin'i"]
+   ["Ἰησοῦ" "Jesosy"]
+   ["Χριστοῦ," "Kristy"]
+   ["ᾧ" "izay"]
+   ["ἡ" "ny"]
+   ["δόξα" "voninahitra"]
+   ["εἰς" "amin'ny"]
+   ["τοὺς" "ny"]
+   ["αἰῶνας" "taona maro"]
+   ["τῶν" "ny"]
+   ["αἰώνων·" "taona maro"]
+   ["ἀμήν." "Amen"]],
+  22
+  [["Παρακαλῶ" "Mangataka"]
+   ["δὲ" "koa"]
+   ["ὑμᾶς," "anareo"]
+   ["ἀδελφοί," "ry rahalahy"]
+   ["ἀνέχεσθε" "zahao"]
+   ["τοῦ" "ny"]
+   ["λόγου" "teny"]
+   ["τῆς" "ny"]
+   ["παρακλήσεως," "famporisihana"]
+   ["καὶ" "ary"]
+   ["γὰρ" "fa"]
+   ["διὰ" "amin'ny"]
+   ["βραχέων" "fohy"]
+   ["ἐπέστειλα" "nanoratra"]
+   ["ὑμῖν." "anareo"]],
+  23
+  [["γινώσκετε" "Mahalala"]
+   ["τὸν" "ny"]
+   ["ἀδελφὸν" "rahalahy"]
+   ["ἡμῶν" "antsika"]
+   ["Τιμόθεον" "Timote"]
+   ["ἀπολελυμένον," "voafidy"]
+   ["μεθ'" "miaraka"]
+   ["οὗ" "izay"]
+   ["ἐὰν" "raha"]
+   ["τάχιον" "haingana"]
+   ["ἔρχηται" "ho avy"]
+   ["ὄψομαι" "hita"]
+   ["ὑμᾶς." "anareo"]],
+  24
+  [["ἀσπάσασθε" "Miarahaba"]
+   ["πάντας" "reo rehetra"]
+   ["τοὺς" "ny"]
+   ["ἡγουμένους" "mitarika"]
+   ["ὑμῶν" "anareo"]
+   ["καὶ" "sy"]
+   ["πάντας" "reo rehetra"]
+   ["τοὺς" "ny"]
+   ["ἁγίους." "masina"]
+   ["ἀσπάζονται" "miarahaba"]
+   ["ὑμᾶς" "anareo"]
+   ["οἱ" "ireo"]
+   ["ἀπὸ" "avy"]
+   ["τῆς" "amin'ny"]
+   ["Ἰταλίας." "Italia"]],
+  25
+  [["Ἡ" "Ny"]
+   ["χάρις" "fahasoavana"]
+   ["μετὰ" "miaraka"]
+   ["πάντων" "reo rehetra"]
+   ["ὑμῶν." "anareo"]]}}

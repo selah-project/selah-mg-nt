@@ -1,0 +1,235 @@
+{:lang :mg,
+ :book :titus,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "71f466ebf4894531544dc2cda402a03734c707da89e7031764ca227aa24c1c65"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Σὺ" "ianao"]
+   ["δὲ" "fa"]
+   ["λάλει" "mitena"]
+   ["ἃ" "izay"]
+   ["πρέπει" "mety"]
+   ["τῇ" "[art.]"]
+   ["ὑγιαινούσῃ" "marina"]
+   ["διδασκαλίᾳ." "fampianarana"]],
+  2
+  [["πρεσβύτας" "Antioka"]
+   ["νηφαλίους" "tondram-panahy"]
+   ["εἶναι," "ho"]
+   ["σεμνούς," "manetriketrika"]
+   ["σώφρονας," "aro-panahy"]
+   ["ὑγιαίνοντας" "marina"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "finoana"]
+   ["τῇ" "[art.]"]
+   ["ἀγάπῃ," "fitiavana"]
+   ["τῇ" "[art.]"]
+   ["ὑπομονῇ." "faharetana"]],
+  3
+  [["πρεσβύτιδας" "vehivavy antitra"]
+   ["ὡσαύτως" "toy izany koa"]
+   ["ἐν" "amin'ny"]
+   ["καταστήματι" "fitondran-tena"]
+   ["ἱεροπρεπεῖς," "masina"]
+   ["μὴ" "aza"]
+   ["διαβόλους" "mpiteny ratsy"]
+   ["μὴ" "aza"]
+   ["οἴνῳ" "divay"]
+   ["πολλῷ" "be"]
+   ["δεδουλωμένας," "voageja"]
+   ["καλοδιδασκάλους," "mpampianatra tsara"]],
+  4
+  [["ἵνα" "mba hahafahan'ny"]
+   ["σωφρονίζωσιν" "mampahery saina"]
+   ["τὰς" "[art.]"]
+   ["νέας" "tanora"]
+   ["φιλάνδρους" "tia vady"]
+   ["εἶναι," "ho"]
+   ["φιλοτέκνους," "tia zanaka"]],
+  5
+  [["σώφρονας," "aro-panahy"]
+   ["ἁγνάς," "madio"]
+   ["οἰκουργούς" "mikarakara tokantrano"]
+   ["ἀγαθάς," "tsara"]
+   ["ὑποτασσομένας" "manaiky fanapahana"]
+   ["τοῖς" "[art.]"]
+   ["ἰδίοις" "ny tenany"]
+   ["ἀνδράσιν," "vadiny"]
+   ["ἵνα" "mba tsy hanao"]
+   ["μὴ" "tsy"]
+   ["ὁ" "[art.]"]
+   ["λόγος" "teny"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Andriamanitra"]
+   ["βλασφημῆται." "ho vazivazy"]],
+  6
+  [["Τοὺς" "[art.]"]
+   ["νεωτέρους" "tanora lahy"]
+   ["ὡσαύτως" "toy izany koa"]
+   ["παρακάλει" "anaro"]
+   ["σωφρονεῖν" "hiaina saina"]],
+  7
+  [["περὶ" "amin'ny"]
+   ["πάντα," "zavatra rehetra"]
+   ["σεαυτὸν" "tenanao"]
+   ["παρεχόμενος" "manao"]
+   ["τύπον" "ohatra"]
+   ["καλῶν" "tsara"]
+   ["ἔργων," "asa"]
+   ["ἐν" "amin'ny"]
+   ["τῇ" "[art.]"]
+   ["διδασκαλίᾳ" "fampianarana"]
+   ["ἀφθορίαν," "fahadiovana"]
+   ["σεμνότητα," "lafiny manetriketrika"]],
+  8
+  [["λόγον" "teny"]
+   ["ὑγιῆ" "marina"]
+   ["ἀκατάγνωστον," "tsy azo tsikeraina"]
+   ["ἵνα" "mba hahafahan'ny"]
+   ["ὁ" "[art.]"]
+   ["ἐξ" "avy amin'ny"]
+   ["ἐναντίας" "mifanohitra"]
+   ["ἐντραπῇ" "ho menatra"]
+   ["μηδὲν" "tsy misy na inona na inona"]
+   ["ἔχων" "manana"]
+   ["λέγειν" "hiresaka"]
+   ["περὶ" "momba"]
+   ["ἡμῶν" "antsika"]
+   ["φαῦλον." "ratsy"]],
+  9
+  [["Δούλους" "Mpanompo"]
+   ["ἰδίοις" "ny tenany"]
+   ["δεσπόταις" "tompony"]
+   ["ὑποτάσσεσθαι" "hanoa fanapahana"]
+   ["ἐν" "amin'ny"]
+   ["πᾶσιν," "zavatra rehetra"]
+   ["εὐαρέστους" "mahafaly"]
+   ["εἶναι," "ho"]
+   ["μὴ" "tsy"]
+   ["ἀντιλέγοντας," "manohitra"]],
+  10
+  [["μὴ" "tsy"]
+   ["νοσφιζομένους," "mamitaka"]
+   ["ἀλλὰ" "fa"]
+   ["πᾶσαν" "fiankinana"]
+   ["πίστιν" "tsara"]
+   ["ἐνδεικνυμένους" "aseho"]
+   ["ἀγαθήν," "tsara"]
+   ["ἵνα" "mba hahafahan'ny"]
+   ["τὴν" "[art.]"]
+   ["διδασκαλίαν" "fampianarana"]
+   ["τὴν" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["σωτῆρος" "Mpamonjy"]
+   ["ἡμῶν" "ntsika"]
+   ["θεοῦ" "Andriamanitra"]
+   ["κοσμῶσιν" "haingo"]
+   ["ἐν" "amin'ny"]
+   ["πᾶσιν." "zavatra rehetra"]],
+  11
+  [["Ἐπεφάνη" "niseho"]
+   ["γὰρ" "fa"]
+   ["ἡ" "[art.]"]
+   ["χάρις" "fahasoavana"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Andriamanitra"]
+   ["σωτήριος" "mamonjy"]
+   ["πᾶσιν" "olona rehetra"]
+   ["ἀνθρώποις," "olona"]],
+  12
+  [["παιδεύουσα" "mampianatra"]
+   ["ἡμᾶς" "tsika"]
+   ["ἵνα" "mba hahafahan'ny"]
+   ["ἀρνησάμενοι" "nandà"]
+   ["τὴν" "[art.]"]
+   ["ἀσέβειαν" "tsy fivavahana"]
+   ["καὶ" "sy"]
+   ["τὰς" "[art.]"]
+   ["κοσμικὰς" "isan'izao tontolo izao"]
+   ["ἐπιθυμίας" "filan'ny nofo"]
+   ["σωφρόνως" "amin'ny saina fehezina"]
+   ["καὶ" "sy"]
+   ["δικαίως" "amin'ny fahamarinana"]
+   ["καὶ" "sy"]
+   ["εὐσεβῶς" "amin'ny fivavahana"]
+   ["ζήσωμεν" "hiaina"]
+   ["ἐν" "amin'ny"]
+   ["τῷ" "[art.]"]
+   ["νῦν" "ankehitriny"]
+   ["αἰῶνι," "fiainana"]],
+  13
+  [["προσδεχόμενοι" "andraso"]
+   ["τὴν" "ny"]
+   ["μακαρίαν" "sambatra"]
+   ["ἐλπίδα" "fanantenana"]
+   ["καὶ" "sy"]
+   ["ἐπιφάνειαν" "fisehoana"]
+   ["τῆς" "ny"]
+   ["δόξης" "voninahitra"]
+   ["τοῦ" "ny"]
+   ["μεγάλου" "lehibe"]
+   ["θεοῦ" "Andriamanitra"]
+   ["καὶ" "sy"]
+   ["σωτῆρος" "Mpamonjy"]
+   ["ἡμῶν" "antsika"]
+   ["Χριστοῦ" "Kristy"]
+   ["Ἰησοῦ," "Jesosy"]],
+  14
+  [["ὃς" "izay"]
+   ["ἔδωκεν" "nanome"]
+   ["ἑαυτὸν" "tenany"]
+   ["ὑπὲρ" "hisolo"]
+   ["ἡμῶν" "antsika"]
+   ["ἵνα" "mba"]
+   ["λυτρώσηται" "hamonjy"]
+   ["ἡμᾶς" "antsika"]
+   ["ἀπὸ" "avy amin'ny"]
+   ["πάσης" "tsy fahamarinana rehetra"]
+   ["ἀνομίας" "tsy fahamarinana"]
+   ["καὶ" "ary"]
+   ["καθαρίσῃ" "hanadiovana"]
+   ["ἑαυτῷ" "tenany"]
+   ["λαὸν" "olvona"]
+   ["περιούσιον," "manokana"]
+   ["ζηλωτὴν" "mpaneno"]
+   ["καλῶν" "tsara"]
+   ["ἔργων." "asa"]],
+  15
+  [["Ταῦτα" "Ireo"]
+   ["λάλει" "aza lazaina"]
+   ["καὶ" "ary"]
+   ["παρακάλει" "ampionereo"]
+   ["καὶ" "ary"]
+   ["ἔλεγχε" "anaro"]
+   ["μετὰ" "amin'ny"]
+   ["πάσης" "fahefana rehetra"]
+   ["ἐπιταγῆς·" "fahefana"]
+   ["μηδείς" "aza misy"]
+   ["σου" "anao"]
+   ["περιφρονείτω." "manao tsinontsinona"]]}}
